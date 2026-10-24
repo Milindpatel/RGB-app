@@ -6,14 +6,33 @@ body{
 
 .square{
     width: 30%;
-    background: purple;
+    border: none;
+    cursor: pointer;
+    background: #232323;
     padding-bottom: 30%;
     float: left;
     margin: 1.66%;
     border-radius: 15%;
     transition: background 0.6s;
-    -webkit-transition: background 0.6s;
-    -moz-transition: background 0.6s;
+}
+
+.square[hidden]{
+    display: none;
+}
+
+.square:disabled{
+    cursor: default;
+}
+
+.square:focus-visible{
+    outline: 3px solid white;
+    outline-offset: 2px;
+}
+
+#container::after{
+    content: "";
+    display: block;
+    clear: both;
 }
 
 #container{
@@ -34,7 +53,7 @@ h1{
 
 #message{
     display: inline-block;
-    width:20%;
+    min-width: 20%;
 }
 
 #stripe{
@@ -63,9 +82,10 @@ button{
     letter-spacing: 1px;
     font-size: inherit;
     transition: all 0.3s;
-    -webkit-transition: all 0.3s;
-    -moz-transition: all 0.3s;
-    outline: none;
+}
+
+button:focus-visible{
+    outline: 2px solid steelblue;
 }
 
 button:hover{

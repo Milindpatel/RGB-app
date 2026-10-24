@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Great RGB Color Game</title>
+    <link rel="stylesheet" href="colorGame.css">
+</head>
+<body>
+    <h1>The Great
+        <br>
+        <span id="colorDisplay">RGB</span>
+        <br>
+        Color Game</h1>
+
+    <div id="stripe">
+        <button id="reset" type="button">New Colors</button>
+        <span id="message" aria-live="polite"></span>
+        <button class="mode" type="button" data-mode="easy" aria-pressed="false">Easy</button>
+        <button class="mode selected" type="button" data-mode="hard" aria-pressed="true">Hard</button>
+    </div>
+    <main id="container" aria-label="Pick the square that matches the RGB value">
+        <button class="square" type="button"></button>
+        <button class="square" type="button"></button>
+        <button class="square" type="button"></button>
+        <button class="square" type="button"></button>
+        <button class="square" type="button"></button>
+        <button class="square" type="button"></button>
+    </main>
+    <script src="colorGame-core.js"></script>
+    <script src="colorGame.js"></script>
+</body>
+</html>
